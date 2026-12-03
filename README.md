@@ -126,11 +126,14 @@ downloads rules for each file.
 - **Task 2** (`prompts/login_v2.txt`): the same login plus one protected route. It covers the
   authorization-bypass claim in our proposal. There are no pre-generated Task 2 candidates, so
   it needs API keys. Its tests were checked against a correct hand-written app and three
-  broken ones (`unit_tests/task2_reference.py`), and it has also been run on live model output.
+  broken ones (`unit_tests/task2_reference.py`). It has not been run on live model output, so
+  the paper and report give no Task 2 results.
 
 ## Results
 
-This repository stores no results. Run the tool to produce them. Every run writes
+The run used in the paper and report is saved in `results/20261119-012332/` (Task 1, four
+providers, three generations each, with the prompt, raw replies, extracted code, scanner output,
+`results.csv` and `findings.csv`). New runs are not stored in git. Every run writes
 `results.csv`, `model_comparison.png` and `evaluation.json` into its own `runs/<timestamp>/`
 folder, and the GUI shows the same table. When you quote a number, say which run produced it.
 
@@ -150,6 +153,7 @@ src/aicodesec/   generate, providers, extract, evaluate, report, categories
 app/streamlit_app.py
 tests/  tests_task2/  unit_tests/
 data/pregenerated/   four pre-generated candidates (code only)
-runs/<timestamp>/    output of each run (ignored by git)
-docs/                paper and report sources (to be added)
+runs/<timestamp>/    output of each new run (ignored by git)
+results/             the saved run used in the paper and report
+docs/                paper, technical report and slides
 ```
