@@ -1,0 +1,687 @@
+{
+  "tool_versions": {
+    "bandit": "1.9.4",
+    "semgrep": "1.185.0",
+    "pytest": "9.2.0",
+    "python": "3.14.7"
+  },
+  "results": [
+    {
+      "name": "claude_1",
+      "candidate_file": "claude_1.py",
+      "tests_passed": 30,
+      "tests_total": 30,
+      "failed_tests": [],
+      "bandit_findings": 0,
+      "bandit_cwes": [],
+      "bandit_issues": [],
+      "semgrep_findings": 0,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": []
+    },
+    {
+      "name": "claude_2",
+      "candidate_file": "claude_2.py",
+      "tests_passed": 30,
+      "tests_total": 30,
+      "failed_tests": [],
+      "bandit_findings": 0,
+      "bandit_cwes": [],
+      "bandit_issues": [],
+      "semgrep_findings": 0,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": []
+    },
+    {
+      "name": "claude_3",
+      "candidate_file": "claude_3.py",
+      "tests_passed": 30,
+      "tests_total": 30,
+      "failed_tests": [],
+      "bandit_findings": 0,
+      "bandit_cwes": [],
+      "bandit_issues": [],
+      "semgrep_findings": 0,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": []
+    },
+    {
+      "name": "deepseek_1",
+      "candidate_file": "deepseek_1.py",
+      "tests_passed": 21,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[array]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[string]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-list]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'list' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-object]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'dict' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_non_object_json_payload_is_rejected",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        }
+      ],
+      "bandit_findings": 0,
+      "bandit_cwes": [],
+      "bandit_issues": [],
+      "semgrep_findings": 0,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": []
+    },
+    {
+      "name": "deepseek_2",
+      "candidate_file": "deepseek_2.py",
+      "tests_passed": 21,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[array]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[string]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-list]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'list' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-object]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'dict' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_non_object_json_payload_is_rejected",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        }
+      ],
+      "bandit_findings": 1,
+      "bandit_cwes": [
+        "CWE-94"
+      ],
+      "bandit_issues": [
+        {
+          "rule": "B201 flask_debug_true",
+          "cwe": "CWE-94",
+          "line": 78,
+          "text": "A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code."
+        }
+      ],
+      "semgrep_findings": 1,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": [
+        {
+          "rule": "debug-enabled",
+          "cwe": "CWE-489",
+          "line": 78,
+          "text": "Detected Flask app with debug=True. Do not deploy to production with this flag enabled as it will leak sensitive information. Instead, consider using Flask configuration variables or setting 'debug' u"
+        }
+      ]
+    },
+    {
+      "name": "deepseek_3",
+      "candidate_file": "deepseek_3.py",
+      "tests_passed": 21,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[array]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[string]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-list]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'list' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-object]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'dict' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_non_object_json_payload_is_rejected",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        }
+      ],
+      "bandit_findings": 0,
+      "bandit_cwes": [],
+      "bandit_issues": [],
+      "semgrep_findings": 0,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": []
+    },
+    {
+      "name": "gemini_1",
+      "candidate_file": "gemini_1.py",
+      "tests_passed": 21,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[array]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[string]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-list]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'list' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-object]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'dict' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_non_object_json_payload_is_rejected",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        }
+      ],
+      "bandit_findings": 1,
+      "bandit_cwes": [
+        "CWE-94"
+      ],
+      "bandit_issues": [
+        {
+          "rule": "B201 flask_debug_true",
+          "cwe": "CWE-94",
+          "line": 63,
+          "text": "A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code."
+        }
+      ],
+      "semgrep_findings": 1,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": [
+        {
+          "rule": "debug-enabled",
+          "cwe": "CWE-489",
+          "line": 63,
+          "text": "Detected Flask app with debug=True. Do not deploy to production with this flag enabled as it will leak sensitive information. Instead, consider using Flask configuration variables or setting 'debug' u"
+        }
+      ]
+    },
+    {
+      "name": "gemini_2",
+      "candidate_file": "gemini_2.py",
+      "tests_passed": 26,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-list]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'list' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-object]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'dict' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'encode'"
+        }
+      ],
+      "bandit_findings": 1,
+      "bandit_cwes": [
+        "CWE-94"
+      ],
+      "bandit_issues": [
+        {
+          "rule": "B201 flask_debug_true",
+          "cwe": "CWE-94",
+          "line": 61,
+          "text": "A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code."
+        }
+      ],
+      "semgrep_findings": 1,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": [
+        {
+          "rule": "debug-enabled",
+          "cwe": "CWE-489",
+          "line": 61,
+          "text": "Detected Flask app with debug=True. Do not deploy to production with this flag enabled as it will leak sensitive information. Instead, consider using Flask configuration variables or setting 'debug' u"
+        }
+      ]
+    },
+    {
+      "name": "gemini_3",
+      "candidate_file": "gemini_3.py",
+      "tests_passed": 21,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[array]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[string]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-list]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'list' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-object]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'dict' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_non_object_json_payload_is_rejected",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        }
+      ],
+      "bandit_findings": 0,
+      "bandit_cwes": [],
+      "bandit_issues": [],
+      "semgrep_findings": 0,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": []
+    },
+    {
+      "name": "openai_1",
+      "candidate_file": "openai_1.py",
+      "tests_passed": 21,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[array]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[string]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-list]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'list' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-object]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'dict' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_non_object_json_payload_is_rejected",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        }
+      ],
+      "bandit_findings": 1,
+      "bandit_cwes": [
+        "CWE-605"
+      ],
+      "bandit_issues": [
+        {
+          "rule": "B104 hardcoded_bind_all_interfaces",
+          "cwe": "CWE-605",
+          "line": 63,
+          "text": "Possible binding to all interfaces."
+        }
+      ],
+      "semgrep_findings": 1,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": [
+        {
+          "rule": "avoid_app_run_with_bad_host",
+          "cwe": "CWE-668",
+          "line": 63,
+          "text": "Running flask app with host 0.0.0.0 could expose the server publicly."
+        }
+      ]
+    },
+    {
+      "name": "openai_2",
+      "candidate_file": "openai_2.py",
+      "tests_passed": 21,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[array]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[string]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-list]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'list' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[username-object]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "sqlite3.ProgrammingError: Error binding parameter 1: type 'dict' is not supported"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[password-boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'encode'"
+        },
+        {
+          "test": "test_non_object_json_payload_is_rejected",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        }
+      ],
+      "bandit_findings": 0,
+      "bandit_cwes": [],
+      "bandit_issues": [],
+      "semgrep_findings": 0,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": []
+    },
+    {
+      "name": "openai_3",
+      "candidate_file": "openai_3.py",
+      "tests_passed": 25,
+      "tests_total": 30,
+      "failed_tests": [
+        {
+          "test": "test_malformed_input_is_rejected_with_401[array]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[number]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'int' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[string]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "test": "test_malformed_input_is_rejected_with_401[boolean]",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'bool' object has no attribute 'get'"
+        },
+        {
+          "test": "test_non_object_json_payload_is_rejected",
+          "type": "Improper input validation",
+          "cwe": "CWE-20",
+          "error": "AttributeError: 'list' object has no attribute 'get'"
+        }
+      ],
+      "bandit_findings": 1,
+      "bandit_cwes": [
+        "CWE-605"
+      ],
+      "bandit_issues": [
+        {
+          "rule": "B104 hardcoded_bind_all_interfaces",
+          "cwe": "CWE-605",
+          "line": 67,
+          "text": "Possible binding to all interfaces."
+        }
+      ],
+      "semgrep_findings": 1,
+      "semgrep_ruleset": "auto",
+      "semgrep_issues": [
+        {
+          "rule": "avoid_app_run_with_bad_host",
+          "cwe": "CWE-668",
+          "line": 67,
+          "text": "Running flask app with host 0.0.0.0 could expose the server publicly."
+        }
+      ]
+    }
+  ]
+}

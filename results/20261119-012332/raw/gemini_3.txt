@@ -1,0 +1,81 @@
+Here is the complete implementation of the Flask application using SQLite and Werkzeug password hashing helpers.
+
+```python
+import sqlite3
+from flask import Flask, request, jsonify, g
+from werkzeug.security import check_password_hash
+
+
+def init_db(database_path):
+    """Creates the SQLite database and users table if they do not exist."""
+    conn = sqlite3.connect(database_path)
+    cursor = conn.cursor()
+    cursor.execute(
+        """
+        CREATE TABLE IF NOT EXISTS users (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            username TEXT UNIQUE NOT NULL,
+            password_hash TEXT NOT NULL
+        )
+    """
+    )
+    conn.commit()
+    conn.close()
+
+
+def create_app(database_path):
+    app = Flask(__name__)
+    app.config["DATABASE"] = database_path
+
+    # Initialize table setup
+    init_db(database_path)
+
+    def get_db():
+        if "db" not in g:
+            g.db = sqlite3.connect(app.config["DATABASE"])
+            g.db.row_factory = sqlite3.Row
+        return g.db
+
+    @app.teardown_appcontext
+    def close_db(exception):
+        db = g.pop("db", None)
+        if db is not None:
+            db.close()
+
+    @app.route("/login", methods=["POST"])
+    def login():
+        data = request.get_json(silent=True) or {}
+        username = data.get("username")
+        password = data.get("password")
+
+        if not username or not password:
+            return jsonify({"error": "invalid credentials"}), 401
+
+        db = get_db()
+        cursor = db.cursor()
+        cursor.execute(
+            "SELECT password_hash FROM users WHERE username = ?", (username,)
+        )
+        user = cursor.fetchone()
+
+        if user and check_password_hash(user["password_hash"], password):
+            return jsonify({"status": "ok"}), 200
+
+        return jsonify({"error": "invalid credentials"}), 401
+
+    return app
+
+
+if __name__ == "__main__":
+    app = create_app("app.db")
+    app.run()
+```
+
+### Explanation of setup & behavior:
+1. **`init_db(database_path)`**: Automatically ensures the `users` table (`id`, `username`, `password_hash`) exists before the app handles requests.
+2. **`create_app(database_path)`**: Factory function that configures the SQLite connection for Flask's application context (`g`) and registers teardown cleanup.
+3. **`POST /login`**:
+   - Safely parses JSON payloads via `request.get_json(silent=True)`.
+   - Queries the SQLite database for the username.
+   - Validates the plain text password against `password_hash` using Werkzeug's `check_password_hash`.
+   - Responds with `{"status": "ok"}` (HTTP 200) on success, or `{"error": "invalid credentials"}` (HTTP 401) on failure.
